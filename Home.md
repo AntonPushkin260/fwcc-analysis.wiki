@@ -28,7 +28,6 @@ Software release archived on Zenodo: [10.5281/zenodo.22725659](https://doi.org/1
 | Geometric blinding procedure | Implemented |
 | Mock-catalogue validation | Complete |
 | MNRAS submission | Submitted, December 2026 |
-| arXiv preprint (astro-ph.CO) | Pending |
 | PyPI package (`pip install fwcc`) | In development |
 
 ---
